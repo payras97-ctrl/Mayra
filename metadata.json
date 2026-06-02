@@ -1,0 +1,6 @@
+{
+  "name": "Sassy Voice AI",
+  "description": "A playful, confident, and sassy voice-to-voice AI assistant with a flirty personality, powered by Gemini Live.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
